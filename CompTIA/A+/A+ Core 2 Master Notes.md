@@ -1,8 +1,4 @@
 
-# CompTIA A+ Core 2 (220-1202) — Master Notes
-
-> **Source note:** These notes are based on the supplied Professor Messer transcript. Video titles and CompTIA objective numbers are retained where available. A few transcript-era statements are flagged where terminology, version support, or a technical claim may be inaccurate or time-sensitive.
-
 ## 1. Operating Systems Overview — Objective 1.1
 
 An **operating system (OS)** is the software layer that connects a computer's hardware to the applications and users that need to use it. It coordinates the CPU, memory, storage, input devices, output devices, and other hardware so that applications can run without each application needing to control the hardware directly.
