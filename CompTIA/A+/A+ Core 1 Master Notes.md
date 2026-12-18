@@ -1,7 +1,3 @@
-# CompTIA A+ Core 1 — Master Notes
-
-> **Source:** Professor Messer, CompTIA A+ 220-1201 transcripts supplied for lessons 2.1–2.7, 3.3–3.5, and 5.5. These notes preserve the lesson's concepts, terminology, examples, and technical details in one Obsidian-friendly reference. Where the transcript mentions a topic without explaining it, that limitation is stated rather than filled with unrelated material.
-
 ## 1. Common Ports — CompTIA A+ 220-1201 (2.1)
 
 ### Why port numbers matter
